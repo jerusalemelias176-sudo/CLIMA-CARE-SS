@@ -1,0 +1,782 @@
+[
+  {
+    "week_date": "1/4/2021",
+    "total_cases": "42",
+    "under_5_cases": "7"
+  },
+  {
+    "week_date": "1/11/2021",
+    "total_cases": "38",
+    "under_5_cases": "6"
+  },
+  {
+    "week_date": "1/18/2021",
+    "total_cases": "35",
+    "under_5_cases": "6"
+  },
+  {
+    "week_date": "1/25/2021",
+    "total_cases": "31",
+    "under_5_cases": "5"
+  },
+  {
+    "week_date": "2/1/2021",
+    "total_cases": "33",
+    "under_5_cases": "6"
+  },
+  {
+    "week_date": "2/8/2021",
+    "total_cases": "30",
+    "under_5_cases": "5"
+  },
+  {
+    "week_date": "2/15/2021",
+    "total_cases": "36",
+    "under_5_cases": "6"
+  },
+  {
+    "week_date": "2/22/2021",
+    "total_cases": "39",
+    "under_5_cases": "7"
+  },
+  {
+    "week_date": "3/1/2021",
+    "total_cases": "41",
+    "under_5_cases": "7"
+  },
+  {
+    "week_date": "3/8/2021",
+    "total_cases": "44",
+    "under_5_cases": "7"
+  },
+  {
+    "week_date": "3/15/2021",
+    "total_cases": "48",
+    "under_5_cases": "8"
+  },
+  {
+    "week_date": "3/22/2021",
+    "total_cases": "52",
+    "under_5_cases": "9"
+  },
+  {
+    "week_date": "3/29/2021",
+    "total_cases": "55",
+    "under_5_cases": "9"
+  },
+  {
+    "week_date": "4/5/2021",
+    "total_cases": "58",
+    "under_5_cases": "10"
+  },
+  {
+    "week_date": "4/12/2021",
+    "total_cases": "62",
+    "under_5_cases": "11"
+  },
+  {
+    "week_date": "4/19/2021",
+    "total_cases": "68",
+    "under_5_cases": "12"
+  },
+  {
+    "week_date": "4/26/2021",
+    "total_cases": "72",
+    "under_5_cases": "12"
+  },
+  {
+    "week_date": "5/3/2021",
+    "total_cases": "75",
+    "under_5_cases": "13"
+  },
+  {
+    "week_date": "5/10/2021",
+    "total_cases": "79",
+    "under_5_cases": "13"
+  },
+  {
+    "week_date": "5/17/2021",
+    "total_cases": "85",
+    "under_5_cases": "14"
+  },
+  {
+    "week_date": "5/24/2021",
+    "total_cases": "91",
+    "under_5_cases": "15"
+  },
+  {
+    "week_date": "5/31/2021",
+    "total_cases": "98",
+    "under_5_cases": "17"
+  },
+  {
+    "week_date": "6/7/2021",
+    "total_cases": "102",
+    "under_5_cases": "17"
+  },
+  {
+    "week_date": "6/14/2021",
+    "total_cases": "105",
+    "under_5_cases": "18"
+  },
+  {
+    "week_date": "6/21/2021",
+    "total_cases": "110",
+    "under_5_cases": "19"
+  },
+  {
+    "week_date": "6/28/2021",
+    "total_cases": "115",
+    "under_5_cases": "20"
+  },
+  {
+    "week_date": "7/5/2021",
+    "total_cases": "118",
+    "under_5_cases": "20"
+  },
+  {
+    "week_date": "7/12/2021",
+    "total_cases": "112",
+    "under_5_cases": "19"
+  },
+  {
+    "week_date": "7/19/2021",
+    "total_cases": "105",
+    "under_5_cases": "18"
+  },
+  {
+    "week_date": "7/26/2021",
+    "total_cases": "98",
+    "under_5_cases": "17"
+  },
+  {
+    "week_date": "8/2/2021",
+    "total_cases": "92",
+    "under_5_cases": "16"
+  },
+  {
+    "week_date": "8/9/2021",
+    "total_cases": "85",
+    "under_5_cases": "14"
+  },
+  {
+    "week_date": "8/16/2021",
+    "total_cases": "78",
+    "under_5_cases": "13"
+  },
+  {
+    "week_date": "8/23/2021",
+    "total_cases": "71",
+    "under_5_cases": "12"
+  },
+  {
+    "week_date": "8/30/2021",
+    "total_cases": "65",
+    "under_5_cases": "11"
+  },
+  {
+    "week_date": "9/6/2021",
+    "total_cases": "60",
+    "under_5_cases": "10"
+  },
+  {
+    "week_date": "9/13/2021",
+    "total_cases": "58",
+    "under_5_cases": "10"
+  },
+  {
+    "week_date": "9/20/2021",
+    "total_cases": "62",
+    "under_5_cases": "11"
+  },
+  {
+    "week_date": "9/27/2021",
+    "total_cases": "68",
+    "under_5_cases": "12"
+  },
+  {
+    "week_date": "10/4/2021",
+    "total_cases": "74",
+    "under_5_cases": "13"
+  },
+  {
+    "week_date": "10/11/2021",
+    "total_cases": "81",
+    "under_5_cases": "14"
+  },
+  {
+    "week_date": "10/18/2021",
+    "total_cases": "89",
+    "under_5_cases": "15"
+  },
+  {
+    "week_date": "10/25/2021",
+    "total_cases": "95",
+    "under_5_cases": "16"
+  },
+  {
+    "week_date": "11/1/2021",
+    "total_cases": "104",
+    "under_5_cases": "18"
+  },
+  {
+    "week_date": "11/8/2021",
+    "total_cases": "110",
+    "under_5_cases": "19"
+  },
+  {
+    "week_date": "11/15/2021",
+    "total_cases": "118",
+    "under_5_cases": "20"
+  },
+  {
+    "week_date": "11/22/2021",
+    "total_cases": "124",
+    "under_5_cases": "21"
+  },
+  {
+    "week_date": "11/29/2021",
+    "total_cases": "120",
+    "under_5_cases": "20"
+  },
+  {
+    "week_date": "12/6/2021",
+    "total_cases": "110",
+    "under_5_cases": "19"
+  },
+  {
+    "week_date": "12/13/2021",
+    "total_cases": "95",
+    "under_5_cases": "16"
+  },
+  {
+    "week_date": "12/20/2021",
+    "total_cases": "82",
+    "under_5_cases": "14"
+  },
+  {
+    "week_date": "12/27/2021",
+    "total_cases": "75",
+    "under_5_cases": "13"
+  },
+  {
+    "week_date": "1/3/2022",
+    "total_cases": "125",
+    "under_5_cases": "21"
+  },
+  {
+    "week_date": "1/10/2022",
+    "total_cases": "138",
+    "under_5_cases": "23"
+  },
+  {
+    "week_date": "1/17/2022",
+    "total_cases": "142",
+    "under_5_cases": "24"
+  },
+  {
+    "week_date": "1/24/2022",
+    "total_cases": "140",
+    "under_5_cases": "24"
+  },
+  {
+    "week_date": "1/31/2022",
+    "total_cases": "135",
+    "under_5_cases": "23"
+  },
+  {
+    "week_date": "2/7/2022",
+    "total_cases": "132",
+    "under_5_cases": "22"
+  },
+  {
+    "week_date": "2/14/2022",
+    "total_cases": "128",
+    "under_5_cases": "22"
+  },
+  {
+    "week_date": "2/21/2022",
+    "total_cases": "124",
+    "under_5_cases": "21"
+  },
+  {
+    "week_date": "2/28/2022",
+    "total_cases": "130",
+    "under_5_cases": "22"
+  },
+  {
+    "week_date": "3/7/2022",
+    "total_cases": "145",
+    "under_5_cases": "25"
+  },
+  {
+    "week_date": "3/14/2022",
+    "total_cases": "162",
+    "under_5_cases": "28"
+  },
+  {
+    "week_date": "3/21/2022",
+    "total_cases": "185",
+    "under_5_cases": "31"
+  },
+  {
+    "week_date": "3/28/2022",
+    "total_cases": "210",
+    "under_5_cases": "36"
+  },
+  {
+    "week_date": "4/4/2022",
+    "total_cases": "238",
+    "under_5_cases": "40"
+  },
+  {
+    "week_date": "4/11/2022",
+    "total_cases": "265",
+    "under_5_cases": "45"
+  },
+  {
+    "week_date": "4/18/2022",
+    "total_cases": "290",
+    "under_5_cases": "49"
+  },
+  {
+    "week_date": "4/25/2022",
+    "total_cases": "315",
+    "under_5_cases": "54"
+  },
+  {
+    "week_date": "5/2/2022",
+    "total_cases": "340",
+    "under_5_cases": "58"
+  },
+  {
+    "week_date": "5/9/2022",
+    "total_cases": "365",
+    "under_5_cases": "62"
+  },
+  {
+    "week_date": "5/16/2022",
+    "total_cases": "380",
+    "under_5_cases": "65"
+  },
+  {
+    "week_date": "5/23/2022",
+    "total_cases": "395",
+    "under_5_cases": "67"
+  },
+  {
+    "week_date": "5/30/2022",
+    "total_cases": "410",
+    "under_5_cases": "70"
+  },
+  {
+    "week_date": "6/6/2022",
+    "total_cases": "425",
+    "under_5_cases": "72"
+  },
+  {
+    "week_date": "6/13/2022",
+    "total_cases": "415",
+    "under_5_cases": "71"
+  },
+  {
+    "week_date": "6/20/2022",
+    "total_cases": "380",
+    "under_5_cases": "65"
+  },
+  {
+    "week_date": "6/27/2022",
+    "total_cases": "345",
+    "under_5_cases": "59"
+  },
+  {
+    "week_date": "7/4/2022",
+    "total_cases": "320",
+    "under_5_cases": "54"
+  },
+  {
+    "week_date": "7/11/2022",
+    "total_cases": "310",
+    "under_5_cases": "53"
+  },
+  {
+    "week_date": "7/18/2022",
+    "total_cases": "295",
+    "under_5_cases": "50"
+  },
+  {
+    "week_date": "7/25/2022",
+    "total_cases": "288",
+    "under_5_cases": "49"
+  },
+  {
+    "week_date": "8/1/2022",
+    "total_cases": "305",
+    "under_5_cases": "52"
+  },
+  {
+    "week_date": "8/8/2022",
+    "total_cases": "330",
+    "under_5_cases": "56"
+  },
+  {
+    "week_date": "8/15/2022",
+    "total_cases": "360",
+    "under_5_cases": "61"
+  },
+  {
+    "week_date": "8/22/2022",
+    "total_cases": "395",
+    "under_5_cases": "67"
+  },
+  {
+    "week_date": "8/29/2022",
+    "total_cases": "420",
+    "under_5_cases": "71"
+  },
+  {
+    "week_date": "9/5/2022",
+    "total_cases": "455",
+    "under_5_cases": "77"
+  },
+  {
+    "week_date": "9/12/2022",
+    "total_cases": "490",
+    "under_5_cases": "83"
+  },
+  {
+    "week_date": "9/19/2022",
+    "total_cases": "525",
+    "under_5_cases": "89"
+  },
+  {
+    "week_date": "9/26/2022",
+    "total_cases": "550",
+    "under_5_cases": "94"
+  },
+  {
+    "week_date": "10/3/2022",
+    "total_cases": "580",
+    "under_5_cases": "99"
+  },
+  {
+    "week_date": "10/10/2022",
+    "total_cases": "610",
+    "under_5_cases": "104"
+  },
+  {
+    "week_date": "10/17/2022",
+    "total_cases": "645",
+    "under_5_cases": "110"
+  },
+  {
+    "week_date": "10/24/2022",
+    "total_cases": "680",
+    "under_5_cases": "116"
+  },
+  {
+    "week_date": "10/31/2022",
+    "total_cases": "715",
+    "under_5_cases": "122"
+  },
+  {
+    "week_date": "11/7/2022",
+    "total_cases": "740",
+    "under_5_cases": "126"
+  },
+  {
+    "week_date": "11/14/2022",
+    "total_cases": "780",
+    "under_5_cases": "133"
+  },
+  {
+    "week_date": "11/21/2022",
+    "total_cases": "810",
+    "under_5_cases": "138"
+  },
+  {
+    "week_date": "11/28/2022",
+    "total_cases": "845",
+    "under_5_cases": "144"
+  },
+  {
+    "week_date": "12/5/2022",
+    "total_cases": "870",
+    "under_5_cases": "148"
+  },
+  {
+    "week_date": "12/12/2022",
+    "total_cases": "895",
+    "under_5_cases": "152"
+  },
+  {
+    "week_date": "12/19/2022",
+    "total_cases": "850",
+    "under_5_cases": "145"
+  },
+  {
+    "week_date": "12/26/2022",
+    "total_cases": "820",
+    "under_5_cases": "139"
+  },
+  {
+    "week_date": "1/2/2023",
+    "total_cases": "915",
+    "under_5_cases": "156"
+  },
+  {
+    "week_date": "1/9/2023",
+    "total_cases": "980",
+    "under_5_cases": "167"
+  },
+  {
+    "week_date": "1/16/2023",
+    "total_cases": "1040",
+    "under_5_cases": "177"
+  },
+  {
+    "week_date": "1/23/2023",
+    "total_cases": "1105",
+    "under_5_cases": "188"
+  },
+  {
+    "week_date": "1/30/2023",
+    "total_cases": "1080",
+    "under_5_cases": "184"
+  },
+  {
+    "week_date": "2/6/2023",
+    "total_cases": "1020",
+    "under_5_cases": "173"
+  },
+  {
+    "week_date": "2/13/2023",
+    "total_cases": "960",
+    "under_5_cases": "163"
+  },
+  {
+    "week_date": "2/20/2023",
+    "total_cases": "910",
+    "under_5_cases": "155"
+  },
+  {
+    "week_date": "2/27/2023",
+    "total_cases": "850",
+    "under_5_cases": "145"
+  },
+  {
+    "week_date": "3/6/2023",
+    "total_cases": "820",
+    "under_5_cases": "139"
+  },
+  {
+    "week_date": "3/13/2023",
+    "total_cases": "780",
+    "under_5_cases": "133"
+  },
+  {
+    "week_date": "3/20/2023",
+    "total_cases": "740",
+    "under_5_cases": "126"
+  },
+  {
+    "week_date": "3/27/2023",
+    "total_cases": "690",
+    "under_5_cases": "117"
+  },
+  {
+    "week_date": "4/3/2023",
+    "total_cases": "650",
+    "under_5_cases": "111"
+  },
+  {
+    "week_date": "4/10/2023",
+    "total_cases": "610",
+    "under_5_cases": "104"
+  },
+  {
+    "week_date": "4/17/2023",
+    "total_cases": "640",
+    "under_5_cases": "109"
+  },
+  {
+    "week_date": "4/24/2023",
+    "total_cases": "680",
+    "under_5_cases": "116"
+  },
+  {
+    "week_date": "5/1/2023",
+    "total_cases": "710",
+    "under_5_cases": "121"
+  },
+  {
+    "week_date": "5/8/2023",
+    "total_cases": "745",
+    "under_5_cases": "127"
+  },
+  {
+    "week_date": "5/15/2023",
+    "total_cases": "790",
+    "under_5_cases": "134"
+  },
+  {
+    "week_date": "5/22/2023",
+    "total_cases": "830",
+    "under_5_cases": "141"
+  },
+  {
+    "week_date": "5/29/2023",
+    "total_cases": "860",
+    "under_5_cases": "146"
+  },
+  {
+    "week_date": "6/5/2023",
+    "total_cases": "895",
+    "under_5_cases": "152"
+  },
+  {
+    "week_date": "6/12/2023",
+    "total_cases": "920",
+    "under_5_cases": "156"
+  },
+  {
+    "week_date": "6/19/2023",
+    "total_cases": "880",
+    "under_5_cases": "150"
+  },
+  {
+    "week_date": "6/26/2023",
+    "total_cases": "840",
+    "under_5_cases": "143"
+  },
+  {
+    "week_date": "7/3/2023",
+    "total_cases": "790",
+    "under_5_cases": "134"
+  },
+  {
+    "week_date": "7/10/2023",
+    "total_cases": "750",
+    "under_5_cases": "128"
+  },
+  {
+    "week_date": "7/17/2023",
+    "total_cases": "710",
+    "under_5_cases": "121"
+  },
+  {
+    "week_date": "7/24/2023",
+    "total_cases": "680",
+    "under_5_cases": "116"
+  },
+  {
+    "week_date": "7/31/2023",
+    "total_cases": "720",
+    "under_5_cases": "122"
+  },
+  {
+    "week_date": "8/7/2023",
+    "total_cases": "760",
+    "under_5_cases": "129"
+  },
+  {
+    "week_date": "8/14/2023",
+    "total_cases": "810",
+    "under_5_cases": "138"
+  },
+  {
+    "week_date": "8/21/2023",
+    "total_cases": "840",
+    "under_5_cases": "143"
+  },
+  {
+    "week_date": "8/28/2023",
+    "total_cases": "865",
+    "under_5_cases": "147"
+  },
+  {
+    "week_date": "9/4/2023",
+    "total_cases": "890",
+    "under_5_cases": "151"
+  },
+  {
+    "week_date": "9/11/2023",
+    "total_cases": "920",
+    "under_5_cases": "156"
+  },
+  {
+    "week_date": "9/18/2023",
+    "total_cases": "955",
+    "under_5_cases": "162"
+  },
+  {
+    "week_date": "9/25/2023",
+    "total_cases": "980",
+    "under_5_cases": "167"
+  },
+  {
+    "week_date": "10/2/2023",
+    "total_cases": "1020",
+    "under_5_cases": "173"
+  },
+  {
+    "week_date": "10/9/2023",
+    "total_cases": "1060",
+    "under_5_cases": "180"
+  },
+  {
+    "week_date": "10/16/2023",
+    "total_cases": "1100",
+    "under_5_cases": "187"
+  },
+  {
+    "week_date": "10/23/2023",
+    "total_cases": "1050",
+    "under_5_cases": "179"
+  },
+  {
+    "week_date": "10/30/2023",
+    "total_cases": "1020",
+    "under_5_cases": "173"
+  },
+  {
+    "week_date": "11/6/2023",
+    "total_cases": "980",
+    "under_5_cases": "167"
+  },
+  {
+    "week_date": "11/13/2023",
+    "total_cases": "950",
+    "under_5_cases": "162"
+  },
+  {
+    "week_date": "11/20/2023",
+    "total_cases": "920",
+    "under_5_cases": "156"
+  },
+  {
+    "week_date": "11/27/2023",
+    "total_cases": "880",
+    "under_5_cases": "150"
+  },
+  {
+    "week_date": "12/4/2023",
+    "total_cases": "850",
+    "under_5_cases": "145"
+  },
+  {
+    "week_date": "12/11/2023",
+    "total_cases": "820",
+    "under_5_cases": "139"
+  },
+  {
+    "week_date": "12/18/2023",
+    "total_cases": "795",
+    "under_5_cases": "135"
+  },
+  {
+    "week_date": "12/25/2023",
+    "total_cases": "780",
+    "under_5_cases": "133"
+  }
+]
